@@ -141,7 +141,7 @@ if (maxProb < 0.55 || maxProb - secondProb < 0.10) {
 - 모델은 로컬 보관 또는 Hugging Face Hub/S3 등 외부 저장소 활용을 권장
 - `.env` 파일은 Git에 올리지 않으며, 배포 환경에서만 설정
 - 배포 시에는 `Kcelectra_Last_Model/` 폴더(README, classfier.py, finetuned_kcelectra 포함)를 통째로 전달
-
+- 배포 주소: https://huggingface.co/hyunwoo1107/Multi_Emotion_Model
 ---
 
 ## 🧰 참고 리소스
